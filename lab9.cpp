@@ -23,7 +23,7 @@ int getMax(vector<vector<int>>& m, int n){
     for(int i = 0; i<n; i++){
         for(int j = 0; j<n; j++){
             if(abs(m[i][j])>max){
-                max=m[i][j];
+                max=abs(m[i][j]);
             }
         }
     }
@@ -303,7 +303,7 @@ int main()
     cout << endl;
     cout << "Matrix " << m << " with updated element: " << endl;
     if(m=='A') swap_ele(A, row, col, new_val, n);
-    else swap_ele(A, row, col, new_val, n);
+    else swap_ele(B, row, col, new_val, n);
     
     return 0;
 }
